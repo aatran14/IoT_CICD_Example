@@ -9,4 +9,8 @@ describe("isOverheating", () => {
   it("returns false if temp is 70 or below", () => {
     expect(isOverheating(70)).toBe(false);
   });
+
+  it("returns false for negative temperatures", () => {
+    expect(isOverheating(-10)).toBe(false);
+  });
 });
